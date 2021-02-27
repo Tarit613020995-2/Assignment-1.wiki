@@ -1,0 +1,71 @@
+# Jenkinds
+
+1.เมื่อดาวโหลดโปรแกรมเสร็จ ให้ทำการเปิดโปรแกรมเพื่อติดตั้ง
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/1.JPG)
+
+
+2.ทำการเลือก Folder ที่จะติดตั้ง
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/2.JPG)
+
+
+3.ทำการใส่รหัส User(รหัสเครื่อง) และ Password
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/4.JPG)
+
+
+4.ทำการเลือก Port ที่ต้องการ
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/5.JPG)
+
+
+5.เลือก java ที่เรามี (ถ้าไม่มีให้ทำการลงก่อน)
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/6.JPG)
+
+
+6.Custom Setup
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/7.JPG)
+
+
+7.ติดตั้ง Jenkinds
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/8.JPG)
+
+
+8.ติดตั้งเสร็จสิ้น
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/10.JPG)
+
+
+9.เข้าสู่หน้าตั้งค่า Jenkinds
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/11.JPG)
+
+
+10.ตั้งค่า Jenkinds
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/12.JPG)
+
+
+11.สร้าง ID และ Password ในการเข้าใช้ Jenkinds
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/13.JPG)
+
+
+12.ตั้ง URL หน้าแรกหรือ Root 
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/14.JPG)
+
+
+13.เริ่มใช้ Jenkinds
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/15.JPG)
+
+
+14.หน้าแรกของ Jenkinds
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/16.JPG)
+
