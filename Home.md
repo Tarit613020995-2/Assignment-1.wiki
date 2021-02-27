@@ -148,7 +148,7 @@
 
 
 
-4.ทำการเชื่อกับ github
+4.ทำการเชื่อมกับ github
 
 
 ![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/30.JPG)
