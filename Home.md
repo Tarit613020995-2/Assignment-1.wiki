@@ -92,5 +92,7 @@
 ![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/20.JPG)
 
 
+# Jenkins สามารถ Compile code ที่เขียนด้วยภาษาต่างๆ เช่น ภาษา Python ได้โดยอัตโนมัติ
+
 
 
