@@ -69,3 +69,28 @@
 
 ![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/16.JPG)
 
+
+# Jenkins สามารถ Pull code จาก GitHub ได้
+
+1.ไปที่ New Item เพื่อสร้างไฟล์
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/17.JPG)
+
+
+2.ทำการเลือก git และ Url ของ github
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/18.JPG)
+
+
+3.ทำการ save file
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/19.JPG)
+
+
+4.เชื่อมกับ github เสร็จสิ้น
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/20.JPG)
+
+
+
+
