@@ -94,5 +94,38 @@
 
 # Jenkins สามารถ Compile code ที่เขียนด้วยภาษาต่างๆ เช่น ภาษา Python ได้โดยอัตโนมัติ
 
+1.ติดตั้งปลั๊กอินของ python 
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/22.JPG)
+
+
+
+2.สร้างไฟล์ใหม่ขึ้นมาเพื่อใช้ในการรัน python 
+
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/23.JPG)
+
+
+
+3.ทำการเลือกที่ตั้งของ github
+
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/24.JPG)
+
+
+
+4.เลือกไฟล์ python ในการรัน
+
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/25.JPG)
+
+
+
+5.การรันสำเร็จ
+
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/26.JPG)
+
+
 
 
