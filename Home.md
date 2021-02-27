@@ -127,5 +127,54 @@
 ![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/26.JPG)
 
 
+# Jenkins สามารถทำงานร่วมกับ Robotframework เพื่อทำการทดสอบระดับ UAT บน Web application ได้
+
+1.ทำการสร้างไฟล์ Robot เเล้วทำการรันเพื่อเอาผลทดสอบ
+
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/34.JPG)
+
+
+2.ทำการติดตั้งปลั๊กอิน Robot framework
+
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/28.JPG)
+
+
+3.ทำการใส่ข้อมูล Username และ Password ของ github
+
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/29.JPG)
+
+
+
+4.ทำการเชื่อกับ github
+
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/30.JPG)
+
+
+
+5.ใส่โฟลเดอร์ที่เก็บ Robot 
+
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/31.JPG)
+
+
+
+6.เมื่อทำการ build เสร็จจะขึ้น Robot test
+
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/32.JPG)
+
+
+
+7.ผลจาก console output
+
+
+![](https://github.com/Tarit613020995-2/Assignment-1/blob/main/image_jenkins/33.JPG)
+
+
+
 
 
